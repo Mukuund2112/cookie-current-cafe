@@ -84,7 +84,7 @@ function ContactPage() {
           </div>
           <div>
             <h2 className="font-display text-2xl font-bold text-ink">
-              Email &amp; phone
+              Email, phone &amp; Instagram
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-ink/80">
               <a className="underline hover:text-magenta" href={`mailto:${EMAIL}`}>
@@ -97,6 +97,15 @@ function ContactPage() {
               <br />
               <a className="underline hover:text-magenta" href={`tel:${cafe.phoneHref}`}>
                 {cafe.phoneDisplay}
+              </a>
+              <br />
+              <a
+                className="underline hover:text-magenta"
+                href={cafe.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                @{cafe.instagramHandle}
               </a>
             </p>
           </div>
@@ -156,7 +165,7 @@ function ContactPage() {
             </div>
             <button
               type="submit"
-              className="rounded-full bg-turquoise px-8 py-3 font-semibold text-paper transition-colors hover:bg-turquoise/90"
+              className="rounded-full bg-mustard px-8 py-3 font-semibold text-ink transition-colors hover:bg-mustard/90"
             >
               Send message
             </button>
@@ -168,13 +177,21 @@ function ContactPage() {
           <h2 className="font-display text-2xl font-bold text-ink">Find us</h2>
           <iframe
             title="Map showing Garuda Cafe's location"
-            src="https://www.google.com/maps?q=Vidyavardhaka%20Engineering%20College%2C%20Vijayanagar%2C%20Mysuru%2C%20Karnataka&z=15&output=embed"
+            src={`https://www.google.com/maps?q=${cafe.mapLat},${cafe.mapLng}&z=17&output=embed`}
             width="100%"
             height="450"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
             className="mt-4 w-full rounded-[18px] border-0 shadow-[10px_10px_0_var(--color-magenta)]"
           />
+          <a
+            href={cafe.mapsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-6 inline-block text-sm font-semibold text-ink underline hover:text-magenta"
+          >
+            Open in Google Maps ↗
+          </a>
         </div>
       </div>
     </div>

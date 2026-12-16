@@ -13,16 +13,19 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b-[3px] border-magenta bg-turquoise">
+    <header className="sticky top-0 z-50 border-b-[3px] border-magenta bg-sun">
       <nav
         aria-label="Main navigation"
         className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6"
       >
-        <Link
-          to="/"
-          className="font-display text-xl font-bold tracking-wide text-mustard sm:text-2xl"
-        >
-          GARUDA CAFE
+        <Link to="/" className="flex items-center">
+          <img
+            src="/assets/garuda-cafe-wordmark.png"
+            alt="Garuda Cafe"
+            width={616}
+            height={93}
+            className="h-7 w-auto sm:h-8"
+          />
         </Link>
 
         {/* Desktop links */}
@@ -33,9 +36,9 @@ export function Navbar() {
                 to={link.to}
                 activeProps={{
                   className:
-                    "text-mustard underline decoration-2 underline-offset-4",
+                    "text-brown underline decoration-magenta decoration-2 underline-offset-4",
                 }}
-                className="text-sm font-medium text-paper transition-colors hover:text-mustard"
+                className="text-sm font-semibold text-ink transition-colors hover:text-brown"
               >
                 {link.label}
               </Link>
@@ -46,7 +49,7 @@ export function Navbar() {
         {/* Mobile hamburger */}
         <button
           type="button"
-          className="rounded-md p-2 text-paper md:hidden"
+          className="rounded-md p-2 text-brown md:hidden"
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? "Close menu" : "Open menu"}
@@ -58,15 +61,15 @@ export function Navbar() {
 
       {/* Mobile dropdown */}
       {open && (
-        <div id="mobile-menu" className="border-t border-paper/20 md:hidden">
+        <div id="mobile-menu" className="border-t border-brown/25 md:hidden">
           <ul className="w-full px-4 py-2">
             {navLinks.map((link) => (
               <li key={link.to}>
                 <Link
                   to={link.to}
                   onClick={() => setOpen(false)}
-                  activeProps={{ className: "text-mustard underline" }}
-                  className="block py-3 text-base font-medium text-paper transition-colors hover:text-mustard"
+                  activeProps={{ className: "text-brown underline decoration-magenta decoration-2 underline-offset-4" }}
+                  className="block py-3 text-base font-semibold text-ink transition-colors hover:text-brown"
                 >
                   {link.label}
                 </Link>

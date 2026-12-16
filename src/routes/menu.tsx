@@ -33,12 +33,12 @@ export const Route = createFileRoute("/menu")({
 function MenuPage() {
   return (
     <>
-      <header className="border-b-[3px] border-magenta bg-turquoise py-14 text-center md:py-20">
+      <header className="border-b-[3px] border-magenta bg-sun py-14 text-center md:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <h1 className="font-display text-5xl font-bold text-mustard md:text-6xl">
+          <h1 className="font-display text-5xl font-bold text-brown md:text-6xl">
             Menu
           </h1>
-          <p className="mt-3 text-paper">
+          <p className="mt-3 text-ink/80">
             Everything is made fresh through the day — most dishes are
             prepared in 15–20 minutes.
           </p>

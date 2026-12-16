@@ -10,14 +10,14 @@ const sellers: Seller[] = [
     name: "Honey Chilly Potatoes",
     description: "Crispy fries glazed in honey and fiery chilli sauce, topped with sesame.",
     image:
-      "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=900&q=80&auto=format&fit=crop",
+      "/assets/bestsellers/honey-chilli-potato.jpg",
     featured: true,
   },
   {
     name: "Steamed Momos",
     description: "Soft, fluffy dumplings steamed to perfection, with savoury fillings.",
     image:
-      "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=900&q=80&auto=format&fit=crop",
+      "/assets/bestsellers/steamed-momos.jpg",
   },
   {
     name: "Margherita Pizza",

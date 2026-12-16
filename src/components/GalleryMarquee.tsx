@@ -85,14 +85,14 @@ function MarqueeRow({
 
 export function GalleryMarquee() {
   return (
-    <section className="bg-turquoise py-10 md:py-16">
+    <section className="bg-sun py-10 md:py-16">
       <MarqueeRow images={row1} direction="left" />
       <div className="h-4" aria-hidden="true" />
       <MarqueeRow images={row2} direction="right" />
 
       {/* Ambience */}
       <div className="mt-14 text-center md:mt-20">
-        <h2 className="font-display text-3xl font-bold text-mustard md:text-4xl">
+        <h2 className="font-display text-3xl font-bold text-brown md:text-4xl">
           Ambience
         </h2>
         <div
@@ -107,12 +107,12 @@ export function GalleryMarquee() {
       </div>
 
       <div className="mt-12 text-center">
-        <p className="font-display text-2xl font-semibold text-mustard">
+        <p className="font-display text-2xl font-semibold text-brown">
           Come see it in person.
         </p>
         <Link
           to="/contact"
-          className="mt-4 inline-block rounded-full bg-mustard px-8 py-3 font-semibold text-ink transition-colors hover:bg-mustard/90"
+          className="mt-4 inline-block rounded-full bg-brown px-8 py-3 font-semibold text-paper transition-colors hover:bg-brown/90"
         >
           Contact us
         </Link>

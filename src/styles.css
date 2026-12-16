@@ -8,7 +8,9 @@
  * Design system definition.
  *
  * Brand colors (exact, per Garuda Cafe brief):
- *   --turquoise #0AA8A3  primary (nav, dark sections)
+ *   --sun       #FFD84D  primary (nav, footer, banded sections)
+ *   --brown     #7A4410  logo brown (wordmark, headings on --sun)
+ *   --turquoise #0AA8A3  legacy accent (menu prices, focus ring)
  *   --magenta   #FB4E85  premium accents only (thin borders, underlines, offset shadows)
  *   --mustard   #FFBE38  main accent (buttons, headings on turquoise)
  *   --ink       #053B3A  text
@@ -57,6 +59,8 @@
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
   /* Garuda Cafe brand tokens */
+  --color-sun: var(--sun);
+  --color-brown: var(--brown);
   --color-turquoise: var(--turquoise);
   --color-magenta: var(--magenta);
   --color-mustard: var(--mustard);
@@ -104,6 +108,8 @@
   --sidebar-border: oklch(0.929 0.013 255.508);
   --sidebar-ring: oklch(0.704 0.04 256.788);
   /* Garuda Cafe brand colors */
+  --sun: #FFD84D;
+  --brown: #7A4410;
   --turquoise: #0AA8A3;
   --magenta: #FB4E85;
   --mustard: #FFBE38;

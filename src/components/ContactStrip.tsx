@@ -31,7 +31,7 @@ export function ContactStrip() {
         </div>
         <div>
           <h3 className="font-display text-xl font-bold text-ink">
-            Email &amp; phone
+            Email, phone &amp; Instagram
           </h3>
           <p className="mt-2 text-sm leading-relaxed text-ink/80">
             <a
@@ -53,6 +53,15 @@ export function ContactStrip() {
               href={`tel:${cafe.phoneHref}`}
             >
               {cafe.phoneDisplay}
+            </a>
+            <br />
+            <a
+              className="underline transition-colors hover:text-magenta"
+              href={cafe.instagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              @{cafe.instagramHandle}
             </a>
           </p>
         </div>
