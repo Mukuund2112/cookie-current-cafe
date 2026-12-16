@@ -51,7 +51,7 @@ function ContactPage() {
       <h1 className="font-display text-5xl font-bold text-ink md:text-6xl">
         Contact
       </h1>
-      <div className="mt-2 h-[3px] w-24 bg-magenta" aria-hidden="true" />
+      <div className="mt-2 h-[3px] w-24 bg-white" aria-hidden="true" />
 
       <div className="mt-10 grid gap-10 md:grid-cols-2">
         {/* Left: details */}
@@ -182,7 +182,7 @@ function ContactPage() {
             height="450"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            className="mt-4 w-full rounded-[18px] border-0 shadow-[10px_10px_0_var(--color-magenta)]"
+            className="mt-4 w-full rounded-[18px] border-0 shadow-[10px_10px_0_#ffffff]"
           />
           <a
             href={cafe.mapsUrl}

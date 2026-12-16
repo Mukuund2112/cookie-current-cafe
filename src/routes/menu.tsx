@@ -33,7 +33,7 @@ export const Route = createFileRoute("/menu")({
 function MenuPage() {
   return (
     <>
-      <header className="border-b-[3px] border-magenta bg-sun py-14 text-center md:py-20">
+      <header className="border-b-[3px] border-white bg-sun py-14 text-center md:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <h1 className="font-display text-5xl font-bold text-brown md:text-6xl">
             Menu

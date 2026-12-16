@@ -10,7 +10,7 @@ export function MenuSection() {
               {category.title}
             </h2>
             <div
-              className="mt-2 h-[2px] w-full bg-magenta/70"
+              className="mt-2 h-[2px] w-full bg-white"
               aria-hidden="true"
             />
             <ul className="mt-6 space-y-5">

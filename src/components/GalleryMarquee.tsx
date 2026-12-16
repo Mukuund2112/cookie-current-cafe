@@ -96,7 +96,7 @@ export function GalleryMarquee() {
           Ambience
         </h2>
         <div
-          className="mx-auto mt-3 h-1 w-16 rounded-full bg-magenta"
+          className="mx-auto mt-3 h-1 w-16 rounded-full bg-white"
           aria-hidden="true"
         />
       </div>

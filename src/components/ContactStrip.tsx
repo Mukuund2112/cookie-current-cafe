@@ -2,7 +2,7 @@ import { cafe } from "@/data/cafe";
 
 export function ContactStrip() {
   return (
-    <section className="border-t-[3px] border-magenta">
+    <section className="border-t-[3px] border-white">
       {/* Transparent so the page background artwork shows through */}
       <div className="mx-auto grid max-w-6xl gap-8 px-4 py-14 text-center sm:px-6 md:grid-cols-3 md:text-left">
         <div>

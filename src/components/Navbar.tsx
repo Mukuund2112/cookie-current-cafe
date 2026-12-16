@@ -13,7 +13,7 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b-[3px] border-magenta bg-sun">
+    <header className="sticky top-0 z-50 border-b-[3px] border-white bg-sun">
       <nav
         aria-label="Main navigation"
         className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6"
@@ -36,7 +36,7 @@ export function Navbar() {
                 to={link.to}
                 activeProps={{
                   className:
-                    "text-brown underline decoration-magenta decoration-2 underline-offset-4",
+                    "text-brown underline decoration-brown decoration-2 underline-offset-4",
                 }}
                 className="text-sm font-semibold text-ink transition-colors hover:text-brown"
               >
@@ -68,7 +68,7 @@ export function Navbar() {
                 <Link
                   to={link.to}
                   onClick={() => setOpen(false)}
-                  activeProps={{ className: "text-brown underline decoration-magenta decoration-2 underline-offset-4" }}
+                  activeProps={{ className: "text-brown underline decoration-brown decoration-2 underline-offset-4" }}
                   className="block py-3 text-base font-semibold text-ink transition-colors hover:text-brown"
                 >
                   {link.label}

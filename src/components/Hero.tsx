@@ -324,16 +324,18 @@ export function Hero() {
             className="absolute inset-0"
             style={{
               background:
-                "linear-gradient(180deg, var(--color-turquoise), var(--color-ink))",
+                "linear-gradient(180deg, var(--color-sun), var(--color-mustard))",
             }}
           />
         )}
 
-        {/* Soft scrim for text readability */}
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-ink/30"
-        />
+        {/* Soft scrim for text readability (only over the frame animation, not the yellow loading screen) */}
+        {frameCount > 0 && (
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-ink/30"
+          />
+        )}
 
        {/* Hero content */}
 <div className="relative z-10 flex h-full flex-col items-center justify-center px-4 text-center">
@@ -341,14 +343,14 @@ export function Hero() {
   
 
   {frameCount === 0 && (
-    <p className="mt-8 max-w-md rounded-lg bg-ink/40 px-4 py-2 text-xs text-paper/90">
+    <p className="mt-8 max-w-md rounded-lg bg-brown/90 px-4 py-2 text-xs font-medium text-paper">
       Preparing hero animation...
     </p>
   )}
 </div>
 
-{/* Thin magenta line */}
-<div className="absolute bottom-6 left-0 right-0 h-[3px] bg-magenta" />
+{/* Thin white line */}
+<div className="absolute bottom-6 left-0 right-0 h-[3px] bg-white" />
 
       </div>
     </section>

@@ -33,7 +33,7 @@ export function BestSellers() {
       <h2 className="font-display text-4xl font-bold text-ink md:text-5xl">
         Our best sellers
       </h2>
-      <div className="mt-2 h-[3px] w-24 bg-magenta" aria-hidden="true" />
+      <div className="mt-2 h-[3px] w-24 bg-white" aria-hidden="true" />
 
       <div className="mt-10 grid gap-8 md:grid-cols-3 md:gap-6">
         {sellers.map((s) => (
@@ -46,7 +46,7 @@ export function BestSellers() {
               height={600}
               className={`aspect-[3/2] w-full rounded-[18px] object-cover ${
                 s.featured
-                  ? "shadow-[10px_10px_0_var(--color-magenta)]"
+                  ? "shadow-[10px_10px_0_#ffffff]"
                   : ""
               }`}
             />

@@ -5,7 +5,7 @@ import { cafe } from "@/data/cafe";
 
 export function Footer() {
   return (
-    <footer className="border-t-[3px] border-magenta bg-sun">
+    <footer className="border-t-[3px] border-white bg-sun">
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-4 px-4 py-8 text-center sm:px-6 md:flex-row md:justify-between md:text-left">
         <div>
           <img
@@ -35,7 +35,7 @@ export function Footer() {
               <li key={link.to}>
                 <Link
                   to={link.to}
-                  activeProps={{ className: "text-brown underline decoration-magenta decoration-2 underline-offset-4" }}
+                  activeProps={{ className: "text-brown underline decoration-brown decoration-2 underline-offset-4" }}
                   className="text-sm font-semibold text-ink transition-colors hover:text-brown"
                 >
                   {link.label}

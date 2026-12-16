@@ -8,7 +8,7 @@ export function OwnerStory() {
           loading="lazy"
           width={900}
           height={1100}
-          className="aspect-[4/5] w-full rounded-[18px] object-cover shadow-[10px_10px_0_var(--color-magenta)]"
+          className="aspect-[4/5] w-full rounded-[18px] object-cover shadow-[10px_10px_0_#ffffff]"
         />
         <div>
           <h2 className="font-display text-4xl font-bold text-brown md:text-5xl">
