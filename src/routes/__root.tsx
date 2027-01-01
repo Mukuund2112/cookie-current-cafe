@@ -9,6 +9,7 @@ import {
   type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { Analytics } from "@vercel/analytics/react";
 
 import appCss from "../styles.css?url";
 
@@ -155,6 +156,7 @@ function RootComponent() {
         </main>
         <Footer />
       </div>
+      <Analytics />
     </QueryClientProvider>
   );
 }
